@@ -1,0 +1,5 @@
+model,auc,accuracy
+Logistic Reg,0.9981,0.976
+Random Forest,0.9999,0.998
+XGBoost,0.9952,0.998
+LightGBM,0.9999,0.998

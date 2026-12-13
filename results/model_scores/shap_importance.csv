@@ -1,0 +1,17 @@
+feature,shap_value
+otd_consistency,0.06180716
+q_consistency,0.030390246
+risk_score,0.016825665
+esg_score,0.013654975
+unit_cost_norm,0.008826714
+quality_score,0.008387886
+otd_rate,0.005866413
+q_trend,0.0048602405
+otd_trend,0.0046954243
+failure_probability,0.0045082653
+q_momentum,0.0017726835
+recovery_speed,0.0013116011
+q_volatility,0.0006337495
+financial_stability,0.00047405506
+defect_rate,0.00020804683
+n_disruptions,0.00015702014

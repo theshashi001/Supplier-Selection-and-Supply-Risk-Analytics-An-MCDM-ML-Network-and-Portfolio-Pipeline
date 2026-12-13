@@ -1,0 +1,6 @@
+comparison,correlation,p_value
+Composite vs TOPSIS,0.8012,0.0
+Composite vs VIKOR,0.8901,0.0
+Composite vs ML,0.9995,0.0
+TOPSIS vs VIKOR,0.8389,0.0
+ML vs Portfolio,0.944,0.0
